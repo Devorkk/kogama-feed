@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Archivo del feed de KoGaMa · buscador</title>
+<meta name="description" content="Buscador estático sobre un archivo histórico del feed público de KoGaMa (2015). Proyecto independiente, sin afiliación con KoGaMa ni Multiverse ApS.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23121826'/%3E%3Crect x='6' y='6' width='9' height='9' fill='%23f5b800'/%3E%3Crect x='17' y='6' width='9' height='9' fill='%2334d399'/%3E%3Crect x='6' y='17' width='9' height='9' fill='%2360a5fa'/%3E%3Crect x='17' y='17' width='9' height='9' fill='%23f472b6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/" aria-label="Inicio">
+    <span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="brand-text"><strong>Archivo del feed</strong><small>KoGaMa · feed</small></span>
+  </a>
+  <nav class="nav">
+    <a href="#/" data-i18n="nav.search">Buscar</a>
+    <a href="#/stats" data-i18n="nav.stats">Estadísticas</a>
+    <a href="#/about" data-i18n="nav.about">Acerca de</a>
+    <button id="lang" class="lang" type="button" title="Language">EN</button>
+  </nav>
+</header>
+
+<main id="app" class="app">
+  <section class="hero">
+    <h1 data-i18n="hero.title">Busca en el feed histórico de KoGaMa</h1>
+    <p class="muted" id="hero-sub" data-i18n="hero.sub">Cargando la base de datos…</p>
+  </section>
+  <form id="search" class="search" autocomplete="off">
+    <div class="search-row">
+      <input id="q" type="search" name="q" placeholder="Texto, usuario o ID de perfil…" data-i18n-ph="search.ph" spellcheck="false">
+      <button type="submit" class="btn primary" data-i18n="search.go">Buscar</button>
+    </div>
+    <div class="filters">
+      <label><span data-i18n="f.type">Tipo</span>
+        <select id="f-type" name="t">
+          <option value="" data-i18n="f.all">Todos</option>
+        </select>
+      </label>
+      <label><span data-i18n="f.from">Desde</span><input id="f-from" type="date" name="from"></label>
+      <label><span data-i18n="f.to">Hasta</span><input id="f-to" type="date" name="to"></label>
+      <label><span data-i18n="f.order">Orden</span>
+        <select id="f-order" name="o">
+          <option value="desc" data-i18n="f.newest">Más recientes</option>
+          <option value="asc" data-i18n="f.oldest">Más antiguos</option>
+        </select>
+      </label>
+    </div>
+  </form>
+  <section id="view" class="view" aria-live="polite"></section>
+</main>
+
+<footer class="foot">
+  <span id="dbstats" class="muted small"></span>
+  <span class="muted small" data-i18n="foot.note">Proyecto independiente de preservación · sin afiliación con KoGaMa® ni Multiverse ApS</span>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "kogama-archivo-tools",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build": "bash build.sh",
+    "serve": "node serve.js .. 8089",
+    "test": "node test.mjs http://localhost:8089/"
+  },
+  "dependencies": {
+    "esbuild": "^0.25.0",
+    "sql.js-httpvfs": "^0.8.12"
+  },
+  "devDependencies": {
+    "playwright": "^1.63.0"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "serverMode": "chunked",
+  "requestChunkSize": 4096,
+  "databaseLengthBytes": 570802176,
+  "serverChunkSize": 6291456,
+  "urlPrefix": "db.sqlite3.",
+  "suffixLength": 3,
+  "cacheBust": "1796517904"
+}
